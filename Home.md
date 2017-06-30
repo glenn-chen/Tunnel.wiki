@@ -25,10 +25,10 @@ Welcome to the Tunnel wiki!
 The goal of the game is to get the character to the end of the tunnel without hitting the walls of the tunnel.
 
 #### Gameplay Mechanics
-[detail the game mechanics, do not include anything about theme/artwork]
+The player will be moving through a tunnel at a fixed horizontal velocity, and must get to the end of the tunnel by changing some part of how the character moves, which will be its vertical position, acceleration, or something else. If the player touches the walls of the tunnel, he will be forced to restart the level.
 
 #### Level Design
-[describe what a typical level or puzzle would look like]
+A typical level would take 15-25 seconds on a perfect run and would have many curves in the tunnel. The player will only be able to control one aspect of their character at a time. There will only be one control style used in a level.
 
 [Back to top ^](#)
 
@@ -42,7 +42,7 @@ The goal of the game is to get the character to the end of the tunnel without hi
 * Game scene
 
 #### Controls/Input
-[describe the control scheme used in the game]
+The player slides their finger on a bar or presses taps the screen, depending on the level, which controls different aspects of their character depending on the level.
 
 #### Classes/SKS
 * Classes
@@ -63,13 +63,13 @@ _planing your game_
 
 #### Week 2
 _finishing a playable build_
-* Finish one of the control schemes
+* Implement all of the control schemes
 
 #### Week 3
-* Get all the control schemes to work and make the tutorials
+* Make all the tutorials and make a few levels for each control scheme
 
 #### Week 4
-* Make a few levels for each control scheme and create the main menu and level selection scenes
+* Make more levels and create the main menu and level selection scenes
 
 #### Week 5
 _starting the polish_
@@ -77,6 +77,6 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* Make the levels more fun
+* Make the levels more fun; make sure each level provides a different experience
 
 [Back to top ^](#)
