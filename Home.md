@@ -42,7 +42,7 @@ A typical level would take 15-25 seconds on a perfect run and would have many cu
 * Game scene
 
 #### Controls/Input
-The player slides their finger on a bar or presses taps the screen, depending on the level, which controls different aspects of their character depending on the level.
+The player slides their finger or taps the screen, depending on the level, which controls different aspects of their character depending on the level.
 
 #### Classes/SKS
 * Classes
