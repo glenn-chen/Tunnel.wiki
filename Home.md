@@ -64,22 +64,27 @@ _planning your game_
 
 #### Week 2
 _finishing a playable build_
-* Implement all of the control schemes and build test levels
+* Implement all of the control schemes [3 days]
+* Build test levels [1 day]
+* Let people test game and collect feedback [2 hours]
+* Change stuff based on feedback [3 hours]
 
 #### Week 3
-* Make all the tutorials and start creating basic levels for each control scheme
-* Create the main menu
+* Make all the tutorials [1 day]
+* Create basic levels for each control scheme [3 days]
+* Create the main menu [1 hour]
 
 #### Week 4
-* Make more challenging, advanced levels and create the level selection
+* Make ~5 levels for each control [3 days]
+* Create the level selection screen [3 hours]
 
 #### Week 5
 _starting the polish_
-* Make more levels, search for bugs, and make the art more interesting
+* Make 10 levels for each control [5 days]
 
 #### Week 6
 _submitting to the App Store_
-* Polish the levels and make them more fun
-* Maybe add sound
+* Find edge cases and debug [2 days]
+* Add art [2 days]
 
 [Back to top ^](#)
