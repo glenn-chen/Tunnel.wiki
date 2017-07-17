@@ -64,15 +64,17 @@ _planning your game_
 
 #### Week 2
 _finishing a playable build_
-* Implement all of the control schemes [3 days]
-* Build test levels [1 day]
+* Implement a couple control schemes [1 day]
+* Make basic levels and tutorials for controls [3 days]
 * Let people test game and collect feedback [2 hours]
 * Change stuff based on feedback [3 hours]
+* Create main menu [1 hour]
 
 #### Week 3
-* Make all the tutorials [1 day]
-* Create basic levels for each control scheme [3 days]
-* Create the main menu [1 hour]
+* Implement float control scheme [2 hours]
+* Make tutorial and a couple test levels for float [4 hours]
+* Create basic levels for float [2 days]
+* Make advanced levels for position and tap [3 days]
 
 #### Week 4
 * Make ~5 levels for each control [3 days]
