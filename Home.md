@@ -78,7 +78,7 @@ _finishing a playable build_
 
 #### Week 4
 * Make ~5 levels for each control [3 days]
-* Create the level selection screen [3 hours]
+* Create the level selection screen [1 day]
 
 #### Week 5
 _starting the polish_
